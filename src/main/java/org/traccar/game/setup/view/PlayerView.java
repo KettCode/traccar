@@ -1,5 +1,7 @@
 package org.traccar.game.setup.view;
 
+import org.traccar.game.view.TrackingSetupView;
+
 public class PlayerView {
 
     private long playerId;
@@ -10,7 +12,7 @@ public class PlayerView {
     private String userDisplayName;
     private String deviceName;
     private String deviceUniqueId;
-    private String clientSetupLink;
+    private TrackingSetupView trackingSetup;
     private boolean active;
 
     public long getPlayerId() {
@@ -77,12 +79,12 @@ public class PlayerView {
         this.deviceUniqueId = deviceUniqueId;
     }
 
-    public String getClientSetupLink() {
-        return clientSetupLink;
+    public TrackingSetupView getTrackingSetup() {
+        return trackingSetup;
     }
 
-    public void setClientSetupLink(String clientSetupLink) {
-        this.clientSetupLink = clientSetupLink;
+    public void setTrackingSetup(TrackingSetupView trackingSetup) {
+        this.trackingSetup = trackingSetup;
     }
 
     public boolean getActive() {

@@ -176,7 +176,7 @@ public class SetupPlayerService {
         if (device != null) {
             view.setDeviceName(device.getName());
             view.setDeviceUniqueId(device.getUniqueId());
-            view.setClientSetupLink(setupClientService.buildSetupLink(device.getUniqueId()));
+            view.setTrackingSetup(setupClientService.buildTrackingSetup(device.getUniqueId()));
         }
         return view;
     }

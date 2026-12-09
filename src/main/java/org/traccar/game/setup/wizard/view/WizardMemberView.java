@@ -1,5 +1,7 @@
 package org.traccar.game.setup.wizard.view;
 
+import org.traccar.game.view.TrackingSetupView;
+
 public class WizardMemberView {
 
     private long memberId;
@@ -10,7 +12,7 @@ public class WizardMemberView {
     private String userDisplayName;
     private String deviceName;
     private String deviceUniqueId;
-    private String clientSetupLink;
+    private TrackingSetupView trackingSetup;
     private String displayName;
     private String role;
     private String status;
@@ -81,12 +83,12 @@ public class WizardMemberView {
         this.deviceUniqueId = deviceUniqueId;
     }
 
-    public String getClientSetupLink() {
-        return clientSetupLink;
+    public TrackingSetupView getTrackingSetup() {
+        return trackingSetup;
     }
 
-    public void setClientSetupLink(String clientSetupLink) {
-        this.clientSetupLink = clientSetupLink;
+    public void setTrackingSetup(TrackingSetupView trackingSetup) {
+        this.trackingSetup = trackingSetup;
     }
 
     public String getDisplayName() {
